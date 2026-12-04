@@ -1,0 +1,20 @@
+{
+  "name": "langchain_protocol",
+  "package": "langchain-protocol",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_protocol — مكتبة langchain_protocol للغة APL للغة APL",
+  "description": "مكتبة langchain_protocol للغة APL. كلمات عربية للغة APL تلف حزمة langchain_protocol.",
+  "entry": "langchain_protocol_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-protocol"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_protocol"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_protocol"
+}
